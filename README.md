@@ -4,7 +4,7 @@
 
 Image Downloader turns permitted collection from public pages or direct image URLs into a controlled, repeatable workflow. It combines bounded discovery, streamed validation, duplicate controls, and recoverable state so users can collect usable media without losing track of what ran or where files were written.
 
-[Download the current Windows package and checksum](https://github.com/Jnapier2/image-downloader/releases/tag/v2026.08.09.1-security.1). The package is the security refresh of application version 2026.08.09.1. The Windows launcher checks the Python environment before processing images, and session files stay in the project folder by default.
+**Current release: 2026.08.09.1.** This release adds one stable Windows launcher and keeps generated output beneath the project folder by default. It preserves the 100-item recoverable queue, timestamped session records, and hard limit of three active downloads from the previous build.
 
 ## Collection safeguards
 
